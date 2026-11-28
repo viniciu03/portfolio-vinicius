@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--ARTIFACT-START-->
+<title>Vinicius André</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Vinicius André dos Santos Souza: estagiário de DevOps e desenvolvedor backend Java. Estudante de Sistemas de Informação na UNIARA, Araraquara-SP.">
+<meta property="og:title" content="Vinicius André · DevOps e Backend Java">
+<meta property="og:description" content="Estagiário de DevOps na Comtele e estudante de Sistemas de Informação.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#064734">
+<link rel="icon" href="assets/img/favicon.webp" type="image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400..600&family=Silkscreen&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/motion.css">
+<script src="js/preferences.js"></script>
+<script src="js/core.js" defer></script>
+<script src="js/data/tree.js" defer></script>
+<script src="js/modules/language.js" defer></script>
+<script src="js/modules/theme.js" defer></script>
+<script src="js/modules/navigation.js" defer></script>
+<script src="js/modules/hero.js" defer></script>
+<script src="js/modules/scene.js" defer></script>
+<script src="js/modules/meadow.js" defer></script>
+<script src="js/modules/cases.js" defer></script>
+<script src="js/modules/sms-calculator.js" defer></script>
+<script src="js/modules/contact.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo"><span lang="pt-BR">Pular para o conteúdo</span><span lang="en">Skip to content</span></a>
+
+<div class="scene" aria-hidden="true">
+  <div class="scene-img"></div>
+  <div class="scene-shade"></div>
+  <div class="scene-wash"></div>
+</div>
+<div class="meadow-bg" aria-hidden="true"><canvas id="meadow-canvas" width="1024" height="576" data-src="assets/img/campo.webp"></canvas></div>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="bar card glass" id="site-bar">
+      <a class="brand" href="#topo" aria-label="Vinicius André">
+        <img class="brand-photo" src="assets/img/foto-96.jpg" alt="" width="36" height="36">
+        <span class="brand-name">vinicius<b>.</b>andre</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Seções">
+        <a href="#sobre"><span lang="pt-BR">Sobre</span><span lang="en">About</span></a>
+        <a href="#experiencia"><span lang="pt-BR">Experiência</span><span lang="en">Experience</span></a>
+        <a href="#projetos"><span lang="pt-BR">Projetos</span><span lang="en">Work</span></a>
+        <a href="#stack">Stack</a>
+        <a href="#formacao"><span lang="pt-BR">Formação</span><span lang="en">Education</span></a>
+        <a href="#contato"><span lang="pt-BR">Contato</span><span lang="en">Contact</span></a>
+      </nav>
+      <div class="tools">
+        <div class="seg" role="group" aria-label="Idioma / Language">
+          <button type="button" data-set-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-btn">
+          <span class="sr-only"><span lang="pt-BR">Alternar entre dia e noite</span><span lang="en">Toggle day and night</span></span>
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>
+        </button>
+        <button type="button" class="icon-btn menu-btn" id="menu-btn" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only"><span lang="pt-BR">Abrir menu</span><span lang="en">Open menu</span></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        </button>
+      </div>
+      <div class="progress" id="progress" aria-hidden="true"></div>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- Hero: the name over the sky of the valley -->
+  <section class="hero" id="topo">
+    <div class="wrap hero-inner">
+      <h1 class="name" id="hero-name"><span>Vinicius</span><span>André</span></h1>
+      <div class="hero-card card glass">
+        <p class="role">
+          <span lang="pt-BR">Estagiário de DevOps · Desenvolvedor Backend Java</span>
+          <span lang="en">DevOps Intern · Java Backend Developer</span>
+        </p>
+        <p class="lead" lang="pt-BR">Estudante de <strong>Sistemas de Informação</strong> e estagiário de <strong>DevOps na Comtele</strong>. Investigo falhas em produção cruzando logs, dados e código, automatizo rotinas com Python e PowerShell e desenvolvo projetos backend com Java e Spring Boot.</p>
+        <p class="lead" lang="en"><strong>Information Systems</strong> student and <strong>DevOps intern at Comtele</strong>. I track down production issues by cross-checking logs, data and code, automate routines with Python and PowerShell, and build backend projects with Java and Spring Boot.</p>
+        <ul class="meta">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            Araraquara, SP
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8 20h8M12 16.5V20"/></svg>
+            <span lang="pt-BR">Presencial, híbrido ou remoto</span><span lang="en">On-site, hybrid or remote</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+            <span lang="pt-BR">PT nativo · EN intermediário</span><span lang="en">PT native · EN intermediate</span>
+          </li>
+        </ul>
+        <div class="cta">
+          <a class="btn btn-primary" href="#projetos">
+            <span lang="pt-BR">Ver casos e projetos</span><span lang="en">See cases and projects</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          </a>
+          <a class="btn" href="#contato"><span lang="pt-BR">Falar comigo</span><span lang="en">Get in touch</span></a>
+          <a class="btn btn-icon" href="https://github.com/viniciu03" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          </a>
+          <a class="btn btn-icon" href="https://www.linkedin.com/in/vin%C3%ADcius-andr%C3%A9-dos-santos-souza-101968159/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          </a>
+        </div>
+      </div>
+      <a class="cue card glass" href="#sobre"><span lang="pt-BR">Role para entrar</span><span lang="en">Scroll to enter</span> <i aria-hidden="true">↓</i></a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="sobre" aria-labelledby="sobre-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><b>GET</b>/sobre</p>
+        <h2 id="sobre-title"><span lang="pt-BR">Investigar, automatizar e explicar</span><span lang="en">Investigate, automate, explain</span></h2>
+      </header>
+      <div class="about-grid">
+        <div class="prose">
+          <div lang="pt-BR">
+            <p>Sou estagiário de DevOps na Comtele, plataforma de mensageria corporativa (SMS e RCS), desde julho de 2026. Boa parte do meu trabalho é investigar. Leio logs no Kibana, consulto MongoDB e SQL Server, leio código C#/.NET e explico o problema com clareza para quem vai corrigir. Quando uma tarefa se repete, escrevo um script para ela.</p>
+            <p>Estou no último semestre de Sistemas de Informação na UNIARA e procuro uma vaga trainee ou júnior em backend Java, DevOps ou Cloud, em que eu possa continuar aprendendo e assumir mais responsabilidade técnica.</p>
+          </div>
+          <div lang="en">
+            <p>I've been a DevOps intern at Comtele, a corporate messaging platform (SMS and RCS), since July 2026. Much of my work is investigation. I read logs in Kibana, query MongoDB and SQL Server, read C#/.NET code and explain the problem clearly to whoever will fix it. When a task keeps repeating, I write a script for it.</p>
+            <p>I'm in the final semester of Information Systems at UNIARA, looking for a trainee or junior role in Java backend, DevOps or Cloud where I can keep learning and take on more technical responsibility.</p>
+          </div>
+        </div>
+
+        <figure class="term" aria-labelledby="term-cap">
+          <div class="term-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <code id="term-cap">~/vinicius $ <b>tail -f</b> <span lang="pt-BR">carreira.log</span><span lang="en">career.log</span></code>
+            <span class="live"><span class="pulse" aria-hidden="true"></span>live</span>
+          </div>
+          <ol class="log">
+            <li><time>2022</time><b class="lv">INFO</b><span><span class="svc">uniara</span><span lang="pt-BR">início: Sistemas de Informação</span><span lang="en">start: Information Systems degree</span></span></li>
+            <li><time>2026-07</time><b class="lv">INFO</b><span><span class="svc">comtele</span><span lang="pt-BR">deploy: estagiário de DevOps</span><span lang="en">deploy: DevOps intern</span></span></li>
+            <li><time>2026</time><b class="lv">INFO</b><span><span class="svc">comtele</span><span lang="pt-BR">fix: API respondia 200 OK sem enviar</span><span lang="en">fix: API answered 200 OK without sending</span></span></li>
+            <li><time>2026</time><b class="lv">INFO</b><span><span class="svc">comtele</span><span lang="pt-BR">automação: relatórios do Jira em Python</span><span lang="en">automation: Jira reports in Python</span></span></li>
+            <li><time>2026</time><b class="lv warn">WARN</b><span><span class="svc">uniara</span><span lang="pt-BR">último semestre em andamento</span><span lang="en">final semester in progress</span></span></li>
+            <li><time>2027-01</time><b class="lv">INFO</b><span><span class="svc">next</span>open_to_work=true role=trainee|junior<span class="caret" aria-hidden="true"></span></span></li>
+          </ol>
+        </figure>
+      </div>
+
+      <dl class="facts">
+        <div><dt><span lang="pt-BR">Base</span><span lang="en">Based in</span></dt><dd>Araraquara, SP</dd></div>
+        <div><dt><span lang="pt-BR">Agora</span><span lang="en">Now</span></dt><dd><span lang="pt-BR">Estagiário de DevOps na Comtele</span><span lang="en">DevOps Intern at Comtele</span></dd></div>
+        <div><dt><span lang="pt-BR">Formação</span><span lang="en">Degree</span></dt><dd><span lang="pt-BR">Sistemas de Informação, UNIARA (2022–2026)</span><span lang="en">Information Systems, UNIARA (2022–2026)</span></dd></div>
+        <div><dt><span lang="pt-BR">Busco</span><span lang="en">Looking for</span></dt><dd><span lang="pt-BR">Trainee ou júnior em backend Java, DevOps ou Cloud</span><span lang="en">Trainee or junior role in Java backend, DevOps or Cloud</span></dd></div>
+        <div><dt><span lang="pt-BR">Modelo</span><span lang="en">Work model</span></dt><dd><span lang="pt-BR">Presencial, híbrido ou remoto</span><span lang="en">On-site, hybrid or remote</span></dd></div>
+        <div><dt><span lang="pt-BR">Início</span><span lang="en">Available</span></dt><dd><span lang="pt-BR">Janeiro de 2027</span><span lang="en">January 2027</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section" id="experiencia" aria-labelledby="xp-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><b>GET</b>/experiencia</p>
+        <h2 id="xp-title"><span lang="pt-BR">Onde trabalho</span><span lang="en">Where I work</span></h2>
+      </header>
+      <div class="xp">
+        <article class="job">
+          <div class="job-side">
+            <p class="period">07/2026 — <span lang="pt-BR">atual</span><span lang="en">present</span><span class="now-badge"><span lang="pt-BR">agora</span><span lang="en">now</span></span></p>
+            <h3 class="org">Comtele</h3>
+            <p class="org-desc"><span lang="pt-BR">Plataforma de mensageria corporativa (SMS e RCS)</span><span lang="en">Corporate messaging platform (SMS and RCS)</span></p>
+          </div>
+          <div class="job-main">
+            <div class="roleblock">
+              <h4><span lang="pt-BR">Estagiário de DevOps</span><span lang="en">DevOps Intern</span></h4>
+              <ul class="points" lang="pt-BR">
+                <li>Diagnostiquei uma falha silenciosa na API de mensagens, em que requisições sem rota retornavam HTTP 200 sem enviar a mensagem, e entreguei a correção para a engenharia. <a href="#caso-200">Ver o caso ↓</a></li>
+                <li>Analiso chamados do time de Customer Success sobre integrações REST (HTTP) e SMPP, investigando configuração, dados, logs e código. Resolvo os casos simples e escalo os complexos com o diagnóstico pronto.</li>
+                <li>Orientei um cliente a corrigir requisições malformadas (HTTP 400), resolvendo o problema sem nenhuma mudança no sistema.</li>
+                <li>Trabalho com servidores Linux, ambientes Docker e recursos da Microsoft Azure e da Vultr, ajustando configurações em arquivos .env de serviços Azure Functions. Acompanho o cluster Kubernetes e os esforços de escalabilidade da plataforma.</li>
+                <li>Consulto MongoDB (Compass) e SQL Server para rastrear histórico, métricas e rotinas operacionais.</li>
+                <li>Desenvolvo e mantenho scripts em PowerShell e Python para automação, relatórios e integração com a API do Jira.</li>
+                <li>Analiso o fluxo do protocolo SMPP (PDUs como bind e submit_sm) com captura de pacotes no Wireshark.</li>
+                <li>Trabalho com quadro Kanban no Jira e dailies, e apoio a documentação de sistemas e processos.</li>
+              </ul>
+              <ul class="points" lang="en">
+                <li>Diagnosed a silent failure in the messaging API, where requests without a route returned HTTP 200 without sending the message, and handed the fix to engineering. <a href="#caso-200">See the case ↓</a></li>
+                <li>Analyze Customer Success requests about REST (HTTP) and SMPP integrations, investigating configuration, data, logs and code. I resolve simple cases and escalate complex ones with the diagnosis ready.</li>
+                <li>Guided a client through fixing malformed requests (HTTP 400), solving the issue with no changes to the system.</li>
+                <li>Work on Linux servers, Docker environments and Microsoft Azure and Vultr resources, adjusting configuration in .env files for Azure Functions services. I follow the Kubernetes cluster and the platform's scalability work.</li>
+                <li>Query MongoDB (Compass) and SQL Server to track history, metrics and operational routines.</li>
+                <li>Build and maintain PowerShell and Python scripts for automation, reporting and Jira API integration.</li>
+                <li>Analyze the SMPP protocol flow (PDUs such as bind and submit_sm) through packet capture in Wireshark.</li>
+                <li>Work with a Kanban board in Jira and daily stand-ups, and support documentation of systems and processes.</li>
+              </ul>
+              <ul class="tags" aria-label="Tecnologias">
+                <li>Kibana</li><li>MongoDB</li><li>SQL Server</li><li>C#/.NET</li><li>Python</li><li>PowerShell</li><li>Linux</li><li>Docker</li><li>Kubernetes</li><li>Azure</li><li>SMPP</li><li>Wireshark</li><li>Jira</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section class="section" id="projetos" aria-labelledby="work-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><b>GET</b>/projetos</p>
+        <h2 id="work-title"><span lang="pt-BR">Casos e projetos</span><span lang="en">Cases and projects</span></h2>
+        <p class="sub" lang="pt-BR">Problemas reais do estágio, contados sem dados internos da empresa, e projetos da faculdade e pessoais.</p>
+        <p class="sub" lang="en">Real problems from my internship, told without the company's internal data, plus university and personal projects.</p>
+      </header>
+
+      <p class="group-label"><span lang="pt-BR">Do estágio</span><span lang="en">From the internship</span></p>
+      <div class="cases">
+
+        <article class="case card" id="caso-200">
+          <div>
+            <div class="case-top">
+              <span class="chip"><span lang="pt-BR">Resolvido</span><span lang="en">Resolved</span></span>
+              <span>Comtele · 2026 · <span lang="pt-BR">produção</span><span lang="en">production</span></span>
+            </div>
+            <h3><span lang="pt-BR">A API que respondia 200 OK e não enviava nada</span><span lang="en">The API that answered 200 OK and sent nothing</span></h3>
+            <dl class="steps">
+              <div>
+                <dt><span lang="pt-BR">Sintoma</span><span lang="en">Symptom</span></dt>
+                <dd><span lang="pt-BR">Requisições sem rota configurada recebiam HTTP 200, mas a mensagem nunca era enviada. Para quem enviava, parecia que tudo tinha funcionado.</span><span lang="en">Requests without a configured route got HTTP 200, but the message was never sent. To the sender, everything looked fine.</span></dd>
+              </div>
+              <div>
+                <dt><span lang="pt-BR">Investigação</span><span lang="en">Investigation</span></dt>
+                <dd><span lang="pt-BR">Cruzei os logs no Kibana com o código C#/.NET no GitHub até encontrar o trecho responsável e entreguei o diagnóstico com a correção ao time de engenharia.</span><span lang="en">I cross-referenced Kibana logs with the C#/.NET code on GitHub until I found the responsible code, then handed the diagnosis and fix to the engineering team.</span></dd>
+              </div>
+              <div>
+                <dt><span lang="pt-BR">Resultado</span><span lang="en">Outcome</span></dt>
+                <dd><span lang="pt-BR">Com a correção aplicada e verificada, a API passou a retornar erro nesses casos. A mudança vale para todos os clientes da plataforma.</span><span lang="en">Once the fix was applied and verified, the API began returning an error in these cases. The change benefits every client on the platform.</span></dd>
+              </div>
+            </dl>
+            <ul class="tags"><li>Kibana</li><li>C#/.NET</li><li>REST</li><li>HTTP</li><li><span lang="pt-BR">causa raiz</span><span lang="en">root cause</span></li></ul>
+          </div>
+          <div class="case-aside">
+            <div class="panel" role="img" aria-label="Antes: 200 OK com mensagem descartada. Depois: erro visível para quem enviou.">
+              <div class="panel-head"><span>response.diff</span><span><span lang="pt-BR">sem rota</span><span lang="en">no route</span></span></div>
+              <div class="code">
+                <span class="code-line ctx">  POST  <span lang="pt-BR">/envio  (rota ausente)</span><span lang="en">/send  (missing route)</span></span>
+                <span class="code-line del">- 200 OK</span>
+                <span class="code-line cm">    # <span lang="pt-BR">mensagem descartada sem aviso</span><span lang="en">message dropped silently</span></span>
+                <span class="code-line add">+ <span lang="pt-BR">erro</span><span lang="en">error</span></span>
+                <span class="code-line cm">    # <span lang="pt-BR">falha visível para quem enviou</span><span lang="en">failure visible to the sender</span></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case card">
+          <div>
+            <div class="case-top">
+              <span class="chip"><span lang="pt-BR">Automação</span><span lang="en">Automation</span></span>
+              <span>Comtele · 2026</span>
+            </div>
+            <h3><span lang="pt-BR">Relatórios de chamados direto da API do Jira</span><span lang="en">Ticket reports straight from the Jira API</span></h3>
+            <dl class="steps">
+              <div>
+                <dt><span lang="pt-BR">Problema</span><span lang="en">Problem</span></dt>
+                <dd><span lang="pt-BR">O time precisava medir quem recebeu e quem finalizou cada chamado em um período, contando atribuições dentro de uma faixa de horário e todas as finalizações.</span><span lang="en">The team needed to measure who was assigned and who closed each ticket over a period, counting assignments within a time window and every closure.</span></dd>
+              </div>
+              <div>
+                <dt><span lang="pt-BR">Solução</span><span lang="en">Solution</span></dt>
+                <dd><span lang="pt-BR">Um script que consulta a API REST do Jira Cloud, percorre a paginação, separa o responsável pelo chamado de quem o finalizou e gera relatórios em CSV. A primeira versão foi em PowerShell e depois passou para Python.</span><span lang="en">A script that queries the Jira Cloud REST API, walks the pagination, separates the ticket's assignee from whoever closed it and writes CSV reports. The first version was PowerShell; it later moved to Python.</span></dd>
+              </div>
+              <div>
+                <dt><span lang="pt-BR">Aprendizado</span><span lang="en">Lesson</span></dt>
+                <dd><span lang="pt-BR">Tratar a paginação exigiu investigar por que o campo nextPageToken não vinha na resposta esperada da API.</span><span lang="en">Handling pagination meant investigating why the nextPageToken field was missing from the expected API response.</span></dd>
+              </div>
+            </dl>
+            <ul class="tags"><li>Python</li><li>PowerShell</li><li>Jira REST API</li><li>CSV</li></ul>
+          </div>
+          <div class="case-aside">
+            <p class="version-line"><s>v1 PowerShell</s><span aria-hidden="true">→</span><b>v2 Python</b></p>
+            <div class="panel">
+              <div class="panel-head"><span>pipeline</span><span>jira → csv</span></div>
+              <ol class="flow">
+                <li><span><span class="node">Jira Cloud REST API</span><small><span lang="pt-BR">busca de chamados por período</span><span lang="en">fetch tickets by period</span></small></span></li>
+                <li><span><span class="node"><span lang="pt-BR">Paginação</span><span lang="en">Pagination</span></span><small><span lang="pt-BR">até a última página de resultados</span><span lang="en">until the last page of results</span></small></span></li>
+                <li><span><span class="node"><span lang="pt-BR">Atribuições × finalizações</span><span lang="en">Assignments × closures</span></span><small><span lang="pt-BR">responsável separado de quem finalizou</span><span lang="en">assignee kept apart from closer</span></small></span></li>
+                <li><span><span class="node"><span lang="pt-BR">Relatórios CSV</span><span lang="en">CSV reports</span></span><small><span lang="pt-BR">detalhado · consolidado · por dia</span><span lang="en">detailed · summary · per day</span></small></span></li>
+              </ol>
+            </div>
+          </div>
+        </article>
+
+        <article class="case card">
+          <div>
+            <div class="case-top">
+              <span class="chip"><span lang="pt-BR">Análise</span><span lang="en">Analysis</span></span>
+              <span>Comtele · 2026</span>
+            </div>
+            <h3><span lang="pt-BR">SMS, SMPP e o limite de 160 caracteres</span><span lang="en">SMS, SMPP and the 160-character limit</span></h3>
+            <dl class="steps">
+              <div>
+                <dt><span lang="pt-BR">Contexto</span><span lang="en">Context</span></dt>
+                <dd><span lang="pt-BR">Clientes precisavam entender por que mensagens longas chegam divididas em partes.</span><span lang="en">Clients needed to understand why long messages arrive split into parts.</span></dd>
+              </div>
+              <div>
+                <dt><span lang="pt-BR">Investigação</span><span lang="en">Investigation</span></dt>
+                <dd><span lang="pt-BR">Analisei o fluxo SMPP (PDUs como bind e submit_sm) em capturas do Wireshark e como textos acima de 160 caracteres viram segmentos concatenados enviados à operadora.</span><span lang="en">I analyzed the SMPP flow (PDUs such as bind and submit_sm) in Wireshark captures, and how texts over 160 characters become concatenated segments sent to the carrier.</span></dd>
+              </div>
+              <div>
+                <dt><span lang="pt-BR">Resultado</span><span lang="en">Outcome</span></dt>
+                <dd><span lang="pt-BR">Exemplos que mostram exatamente onde a mensagem é dividida, usados para explicar o comportamento aos clientes.</span><span lang="en">Examples that show exactly where a message is split, used to explain the behavior to clients.</span></dd>
+              </div>
+            </dl>
+            <ul class="tags"><li>SMPP</li><li>Wireshark</li><li>GSM-7</li><li>UCS-2</li></ul>
+          </div>
+          <div class="case-aside">
+            <div class="panel">
+              <div class="panel-head"><span><span lang="pt-BR">calculadora de segmentos</span><span lang="en">segment calculator</span></span><span><span lang="pt-BR">teste aqui</span><span lang="en">try it</span></span></div>
+              <div class="sms">
+                <label for="sms-text"><span lang="pt-BR">Mensagem SMS</span><span lang="en">SMS message</span></label>
+                <textarea id="sms-text" rows="4" spellcheck="false"></textarea>
+                <div class="sms-stats" aria-live="polite">
+                  <div><span class="k"><span lang="pt-BR">Codificação</span><span lang="en">Encoding</span></span><span class="v" id="sms-enc">GSM-7</span></div>
+                  <div><span class="k"><span lang="pt-BR">Caracteres</span><span lang="en">Characters</span></span><span class="v" id="sms-len">0</span></div>
+                  <div><span class="k"><span lang="pt-BR">Segmentos</span><span lang="en">Segments</span></span><span class="v" id="sms-seg">0</span></div>
+                  <div><span class="k"><span lang="pt-BR">Livres</span><span lang="en">Left</span></span><span class="v" id="sms-left">160</span></div>
+                </div>
+                <div class="sms-bar" id="sms-bar" aria-hidden="true"></div>
+                <p class="sms-hint" id="sms-hint"></p>
+                <div class="sms-foot">
+                  <button type="button" class="btn btn-sm" id="sms-fix"><span lang="pt-BR">Converter para GSM-7</span><span lang="en">Convert to GSM-7</span></button>
+                  <span class="sms-note"><span lang="pt-BR">simulação simplificada</span><span lang="en">simplified simulation</span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="projects-more">
+        <p class="group-label"><span lang="pt-BR">Faculdade e projetos pessoais</span><span lang="en">University and personal projects</span></p>
+        <div class="proj-grid">
+          <article class="proj">
+            <span class="proj-kicker">UNIARA · <span lang="pt-BR">IHC e acessibilidade</span><span lang="en">HCI and accessibility</span></span>
+            <h4><span lang="pt-BR">Navegação de ônibus para pessoas surdocegas</span><span lang="en">Bus navigation for deafblind people</span></h4>
+            <p lang="pt-BR">Proposta de solução para ajudar uma pessoa com deficiência visual e auditiva a usar o ônibus. A regra central era não depender só de áudio nem só de imagem, por isso o projeto prioriza retorno tátil e háptico e oferece alternativas multimodais.</p>
+            <p lang="en">A proposed solution to help a person with visual and hearing impairments ride the bus. The core rule was to never rely on audio alone or on visuals alone, so the project favors tactile and haptic feedback and offers multimodal alternatives.</p>
+            <ul class="tags"><li><span lang="pt-BR">Acessibilidade</span><span lang="en">Accessibility</span></li><li><span lang="pt-BR">IHC</span><span lang="en">HCI</span></li><li><span lang="pt-BR">Háptico</span><span lang="en">Haptics</span></li></ul>
+          </article>
+          <article class="proj">
+            <span class="proj-kicker">UNIARA · Machine Learning</span>
+            <h4><span lang="pt-BR">GAN didática com TensorFlow</span><span lang="en">Teaching GAN with TensorFlow</span></h4>
+            <p lang="pt-BR">Rede generativa adversarial em TensorFlow/Keras que aprende a gerar pontos em uma distribuição em forma de anel, acompanhada de um relatório que explica o funcionamento.</p>
+            <p lang="en">A generative adversarial network in TensorFlow/Keras that learns to generate points on a ring-shaped distribution, with a report that explains how it works.</p>
+            <ul class="tags"><li>Python</li><li>TensorFlow</li><li>Keras</li></ul>
+          </article>
+          <article class="proj">
+            <span class="proj-kicker">UNIARA · MLOps</span>
+            <h4><span lang="pt-BR">MLOps na prática</span><span lang="en">MLOps in practice</span></h4>
+            <p lang="pt-BR">Apresentação sobre como manter modelos em produção: versionamento de dados com DVC, feature stores com Feast, validação de dados com Great Expectations e o problema do training-serving skew.</p>
+            <p lang="en">A talk on keeping models healthy in production: data versioning with DVC, feature stores with Feast, data validation with Great Expectations, and the training-serving skew problem.</p>
+            <ul class="tags"><li>DVC</li><li>Feast</li><li>Great Expectations</li></ul>
+          </article>
+          <a class="proj proj-link" href="https://github.com/viniciu03" target="_blank" rel="noopener">
+            <span class="proj-kicker"><span lang="pt-BR">Pessoal · GitHub</span><span lang="en">Personal · GitHub</span></span>
+            <h4><span><span lang="pt-BR">Projetos Java e Spring Boot</span><span lang="en">Java and Spring Boot projects</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></h4>
+            <p lang="pt-BR">APIs REST com Java 17, Spring Boot, Spring Data JPA e PostgreSQL. O código e o andamento estão no meu GitHub.</p>
+            <p lang="en">REST APIs with Java 17, Spring Boot, Spring Data JPA and PostgreSQL. Code and progress live on my GitHub.</p>
+            <ul class="tags"><li>Java 17</li><li>Spring Boot</li><li>PostgreSQL</li><li>Maven</li></ul>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meadow: from Stack to the end of the page, over the second landscape -->
+  <div class="meadow" id="meadow">
+
+  <!-- Stack -->
+  <section class="section" id="stack" aria-labelledby="stack-title">
+    <div class="wrap">
+      <div class="meadow-panel card glass">
+      <header class="sec-head">
+        <p class="eyebrow"><b>GET</b>/stack</p>
+        <h2 id="stack-title"><span lang="pt-BR">Ferramentas que uso</span><span lang="en">Tools I use</span></h2>
+      </header>
+      <p class="legend">
+        <span><i class="dot on" aria-hidden="true"></i><span lang="pt-BR">uso no dia a dia do estágio</span><span lang="en">used daily at my internship</span></span>
+        <span><i class="dot" aria-hidden="true"></i><span lang="pt-BR">uso em projetos e estudos</span><span lang="en">used in projects and study</span></span>
+      </p>
+      <div class="stack-grid">
+        <div class="stack-group">
+          <h3><span lang="pt-BR">DevOps e infra</span><span lang="en">DevOps and infra</span></h3>
+          <ul>
+            <li><i class="dot on" aria-hidden="true"></i>Linux</li>
+            <li><i class="dot on" aria-hidden="true"></i>Docker</li>
+            <li><i class="dot" aria-hidden="true"></i>Docker Compose</li>
+            <li><i class="dot on" aria-hidden="true"></i>Kubernetes</li>
+            <li><i class="dot on" aria-hidden="true"></i>Azure Functions</li>
+            <li><i class="dot on" aria-hidden="true"></i>Vultr</li>
+            <li><i class="dot on" aria-hidden="true"></i>Git e GitHub</li>
+          </ul>
+        </div>
+        <div class="stack-group">
+          <h3><span lang="pt-BR">Observabilidade</span><span lang="en">Observability</span></h3>
+          <ul>
+            <li><i class="dot on" aria-hidden="true"></i>Kibana</li>
+            <li><i class="dot on" aria-hidden="true"></i>Elasticsearch</li>
+            <li><i class="dot on" aria-hidden="true"></i><span lang="pt-BR">Análise de logs</span><span lang="en">Log analysis</span></li>
+            <li><i class="dot on" aria-hidden="true"></i><span lang="pt-BR">Análise de causa raiz</span><span lang="en">Root cause analysis</span></li>
+            <li><i class="dot on" aria-hidden="true"></i>Wireshark</li>
+          </ul>
+        </div>
+        <div class="stack-group">
+          <h3>Backend</h3>
+          <ul>
+            <li><i class="dot" aria-hidden="true"></i>Java 17</li>
+            <li><i class="dot" aria-hidden="true"></i>Spring Boot</li>
+            <li><i class="dot" aria-hidden="true"></i>Spring WebMVC</li>
+            <li><i class="dot" aria-hidden="true"></i>Spring Data JPA</li>
+            <li><i class="dot" aria-hidden="true"></i>Maven</li>
+            <li><i class="dot on" aria-hidden="true"></i>REST APIs</li>
+            <li><i class="dot on" aria-hidden="true"></i><span lang="pt-BR">C#/.NET (leitura)</span><span lang="en">C#/.NET (reading)</span></li>
+          </ul>
+        </div>
+        <div class="stack-group">
+          <h3><span lang="pt-BR">Bancos de dados</span><span lang="en">Databases</span></h3>
+          <ul>
+            <li><i class="dot on" aria-hidden="true"></i>MongoDB (Compass)</li>
+            <li><i class="dot on" aria-hidden="true"></i>SQL Server</li>
+            <li><i class="dot" aria-hidden="true"></i>PostgreSQL</li>
+            <li><i class="dot" aria-hidden="true"></i><span lang="pt-BR">Modelagem relacional</span><span lang="en">Relational modeling</span></li>
+          </ul>
+        </div>
+        <div class="stack-group">
+          <h3><span lang="pt-BR">Automação e protocolos</span><span lang="en">Automation and protocols</span></h3>
+          <ul>
+            <li><i class="dot on" aria-hidden="true"></i>Python</li>
+            <li><i class="dot on" aria-hidden="true"></i>PowerShell</li>
+            <li><i class="dot on" aria-hidden="true"></i>HTTP</li>
+            <li><i class="dot on" aria-hidden="true"></i>SMPP</li>
+            <li><i class="dot on" aria-hidden="true"></i><span lang="pt-BR">Integração de APIs</span><span lang="en">API integration</span></li>
+          </ul>
+        </div>
+        <div class="stack-group">
+          <h3><span lang="pt-BR">Frontend e linguagens</span><span lang="en">Frontend and languages</span></h3>
+          <ul>
+            <li><i class="dot" aria-hidden="true"></i>JavaScript</li>
+            <li><i class="dot" aria-hidden="true"></i>TypeScript</li>
+            <li><i class="dot" aria-hidden="true"></i>React</li>
+            <li><i class="dot" aria-hidden="true"></i>C</li>
+          </ul>
+        </div>
+        <div class="stack-group">
+          <h3><span lang="pt-BR">Ferramentas</span><span lang="en">Tools</span></h3>
+          <ul>
+            <li><i class="dot on" aria-hidden="true"></i>Jira</li>
+            <li><i class="dot" aria-hidden="true"></i>Postman</li>
+            <li><i class="dot" aria-hidden="true"></i>IntelliJ IDEA</li>
+            <li><i class="dot" aria-hidden="true"></i>VS Code</li>
+            <li><i class="dot" aria-hidden="true"></i>Docker Desktop</li>
+            <li><i class="dot" aria-hidden="true"></i>Trello</li>
+          </ul>
+        </div>
+        <div class="stack-group">
+          <h3><span lang="pt-BR">Métodos</span><span lang="en">Methods</span></h3>
+          <ul>
+            <li><i class="dot on" aria-hidden="true"></i>Kanban</li>
+            <li><i class="dot on" aria-hidden="true"></i>Daily stand-ups</li>
+            <li><i class="dot" aria-hidden="true"></i>Scrum</li>
+            <li><i class="dot" aria-hidden="true"></i>XP</li>
+          </ul>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section" id="formacao" aria-labelledby="edu-title">
+    <div class="wrap">
+      <div class="meadow-panel card glass">
+      <header class="sec-head">
+        <p class="eyebrow"><b>GET</b>/formacao</p>
+        <h2 id="edu-title"><span lang="pt-BR">Formação</span><span lang="en">Education</span></h2>
+      </header>
+      <div class="edu-grid">
+        <div class="edu-content">
+        <article class="edu-main">
+          <p class="period">2022 — 2026</p>
+          <h3><span lang="pt-BR">Bacharelado em Sistemas de Informação</span><span lang="en">Bachelor's in Information Systems</span></h3>
+          <p class="org-desc"><span lang="pt-BR">Universidade de Araraquara (UNIARA) · último semestre</span><span lang="en">University of Araraquara (UNIARA) · final semester</span></p>
+          <p class="topics" lang="pt-BR">Temas trabalhados no curso: algoritmos e análise de complexidade, banco de dados, arquitetura de sistemas e APIs, interação humano-computador e acessibilidade, machine learning e MLOps.</p>
+          <p class="topics" lang="en">Topics covered: algorithms and complexity analysis, databases, systems architecture and APIs, human-computer interaction and accessibility, machine learning and MLOps.</p>
+        </article>
+        <div class="edu-side">
+          <div>
+            <h4><span lang="pt-BR">Estudando agora</span><span lang="en">Currently studying</span></h4>
+            <ul class="tags"><li>Java 17</li><li>Spring Boot</li><li>Docker</li><li>Kubernetes</li><li>CI/CD</li><li>Linux</li></ul>
+          </div>
+          <div>
+            <h4><span lang="pt-BR">Idiomas</span><span lang="en">Languages</span></h4>
+            <ul class="langs">
+              <li><span><span lang="pt-BR">Português</span><span lang="en">Portuguese</span></span><span><span lang="pt-BR">nativo</span><span lang="en">native</span></span></li>
+              <li><span><span lang="pt-BR">Inglês</span><span lang="en">English</span></span><span><span lang="pt-BR">intermediário</span><span lang="en">intermediate</span></span></li>
+            </ul>
+          </div>
+        </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+  <div class="meadow-end" aria-hidden="true"></div>
+  </div>
+
+  <!-- Contact -->
+  <section class="section contact" id="contato" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="meadow-panel card glass">
+      <header class="sec-head">
+        <p class="eyebrow"><b>POST</b>/contato</p>
+        <h2 class="big" id="contact-title"><span lang="pt-BR">Vamos conversar?</span><span lang="en">Let's talk</span></h2>
+        <p class="sub" lang="pt-BR">Procuro uma vaga trainee ou júnior em backend Java, DevOps ou Cloud, com início em janeiro de 2027. Prefiro Araraquara e região, mas também considero o interior de SP, São Paulo e vagas remotas.</p>
+        <p class="sub" lang="en">I'm looking for a trainee or junior role in Java backend, DevOps or Cloud, starting January 2027. I prefer Araraquara and the surrounding region, and I'm also open to the São Paulo interior, São Paulo city and remote roles.</p>
+      </header>
+      <div class="contact-grid">
+        <div class="c-card card">
+          <span class="c-label">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>
+            E-mail
+          </span>
+          <span class="c-value" id="email-text">vinisouzassantos@gmail.com</span>
+          <div class="c-actions">
+            <button type="button" class="btn btn-sm" id="copy-email">
+              <span class="copy-idle"><span lang="pt-BR">Copiar</span><span lang="en">Copy</span></span>
+              <span class="copy-done" hidden><span lang="pt-BR">Copiado</span><span lang="en">Copied</span></span>
+            </button>
+            <a class="btn btn-sm btn-primary" href="mailto:vinisouzassantos@gmail.com"><span lang="pt-BR">Escrever</span><span lang="en">Write</span></a>
+          </div>
+        </div>
+        <a class="c-card card" href="https://www.linkedin.com/in/vin%C3%ADcius-andr%C3%A9-dos-santos-souza-101968159/" target="_blank" rel="noopener">
+          <span class="c-label">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            LinkedIn
+          </span>
+          <span class="c-value">Vinícius André dos Santos Souza</span>
+          <span class="c-go"><span lang="pt-BR">Ver perfil</span><span lang="en">View profile</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </a>
+        <a class="c-card card" href="https://github.com/viniciu03" target="_blank" rel="noopener">
+          <span class="c-label">
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </span>
+          <span class="c-value">@viniciu03</span>
+          <span class="c-go"><span lang="pt-BR">Ver repositórios</span><span lang="en">View repositories</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </a>
+      </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot card glass">
+      <span>© 2026 Vinicius André dos Santos Souza</span>
+      <span class="mono"><span lang="pt-BR">feito à mão com</span><span lang="en">hand-built with</span> HTML · CSS · JavaScript</span>
+      <a href="#topo"><span lang="pt-BR">Voltar ao topo ↑</span><span lang="en">Back to top ↑</span></a>
+    </div>
+  </div>
+</footer>
+
+<!--ARTIFACT-END-->
+</body>
+</html>

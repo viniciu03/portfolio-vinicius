@@ -1,0 +1,119 @@
+/* =========================================================================
+   TOKENS — design tokens and themes
+   Colors (Forest #064734 / Leaf #E0FFC2), fonts and the values the scroll
+   scripts animate (--p, --h, --m). Change the palette or fonts here only.
+   Light values live on :root; "night" values are repeated for the system
+   setting and for the manual toggle so both stay in sync.
+   ========================================================================= */
+:root {
+  --forest: #064734;
+  --leaf: #E0FFC2;
+
+  /* on the washed background */
+  --bg: #064734;
+  --fg: #E0FFC2;
+  --muted: rgba(224, 255, 194, .76);
+  --line: rgba(224, 255, 194, .2);
+  --surface: rgba(224, 255, 194, .07);
+  --surface-2: rgba(224, 255, 194, .12);
+  --accent: #E0FFC2;
+  --accent-ink: #064734;
+  --accent-soft: rgba(224, 255, 194, .14);
+  --accent-ring: rgba(224, 255, 194, .5);
+
+  /* hero title over the sky */
+  --title: #064734;
+  --title-shadow: 0 2px 0 rgba(224, 255, 194, .35);
+
+  /* leaf cards */
+  --card-bg: #E0FFC2;
+  --card-glass: rgba(224, 255, 194, .8);
+  --card-ink: #064734;
+  --card-muted: #3B6652;
+  --card-line: rgba(6, 71, 52, .16);
+  --card-sunk: rgba(6, 71, 52, .07);
+  --card-accent: #064734;
+  --card-accent-ink: #E0FFC2;
+  --card-accent-soft: rgba(6, 71, 52, .1);
+
+  --del: #B42318;
+  --del-bg: rgba(180, 35, 24, .09);
+
+  /* scene */
+  --wash: #064734;
+  --wash-start: 0;
+  --wash-max: .86;
+  --scene-bright: 1;
+  --shadow: 0 1px 2px rgba(2, 31, 23, .08), 0 24px 48px -28px rgba(2, 31, 23, .6);
+
+  --term-bg: #03271D;
+  --term-line: rgba(224, 255, 194, .14);
+  --term-fg: #E0FFC2;
+  --term-dim: rgba(224, 255, 194, .55);
+  --term-info: #9BEA6F;
+  --term-warn: #F2C94C;
+  --term-svc: #A8D8EA;
+
+  --sun: none;
+  --moon: block;
+
+  --font-display: "Archivo", "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-pixel: "Silkscreen", "JetBrains Mono", ui-monospace, monospace;
+  --max: 1200px;
+
+  --p: 0;   /* camera progress, set by script */
+  --h: 0;   /* hero exit progress, set by script */
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #021F17;
+    --title: #E0FFC2;
+    --title-shadow: 0 4px 30px rgba(2, 31, 23, .7);
+    --card-bg: #0A3D2E;
+    --card-glass: rgba(4, 44, 33, .78);
+    --card-ink: #E0FFC2;
+    --card-muted: rgba(224, 255, 194, .74);
+    --card-line: rgba(224, 255, 194, .16);
+    --card-sunk: rgba(0, 0, 0, .22);
+    --card-accent: #E0FFC2;
+    --card-accent-ink: #064734;
+    --card-accent-soft: rgba(224, 255, 194, .12);
+    --del: #F4867B;
+    --del-bg: rgba(244, 134, 123, .12);
+    --wash: #021F17;
+    --wash-start: .38;
+    --wash-max: .9;
+    --scene-bright: .6;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 24px 48px -28px rgba(0, 0, 0, .8);
+    --sun: block;
+    --moon: none;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #021F17;
+  --title: #E0FFC2;
+  --title-shadow: 0 4px 30px rgba(2, 31, 23, .7);
+  --card-bg: #0A3D2E;
+  --card-glass: rgba(4, 44, 33, .78);
+  --card-ink: #E0FFC2;
+  --card-muted: rgba(224, 255, 194, .74);
+  --card-line: rgba(224, 255, 194, .16);
+  --card-sunk: rgba(0, 0, 0, .22);
+  --card-accent: #E0FFC2;
+  --card-accent-ink: #064734;
+  --card-accent-soft: rgba(224, 255, 194, .12);
+  --del: #F4867B;
+  --del-bg: rgba(244, 134, 123, .12);
+  --wash: #021F17;
+  --wash-start: .38;
+  --wash-max: .9;
+  --scene-bright: .6;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 24px 48px -28px rgba(0, 0, 0, .8);
+  --sun: block;
+  --moon: none;
+  color-scheme: dark;
+}

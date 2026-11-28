@@ -1,0 +1,133 @@
+/* =========================================================================
+   LAYOUT — page structure: background scenes, header, section rhythm, footer
+   ========================================================================= */
+
+/* ---------- Scene ---------- */
+.scene { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; background: var(--bg); }
+.scene-img {
+  position: absolute; inset: -3%;
+  background-image: url('../assets/img/paisagem.webp');
+  background-size: cover; background-position: 50% 58%; background-repeat: no-repeat;
+  image-rendering: pixelated;
+  transform-origin: 44% 60%;
+  transform: scale(calc(1.03 + 1.45 * var(--p)));
+  filter: blur(calc(11px * var(--p))) brightness(var(--scene-bright)) saturate(calc(1 + .2 * var(--p)));
+  will-change: transform, filter;
+}
+.scene-wash { position: absolute; inset: 0; background: var(--wash); opacity: calc(var(--wash-start) + (var(--wash-max) - var(--wash-start)) * var(--p)); }
+.scene-shade {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(2, 31, 23, 0) 52%, rgba(2, 31, 23, .38) 100%);
+  opacity: calc(1 - var(--p));
+}
+main, .site-footer { position: relative; z-index: 1; }
+
+/* ---------- Meadow: second pixel-art landscape, fades in at Stack and stays to the end ---------- */
+.meadow { position: relative; z-index: 1; }
+.meadow-bg {
+  position: fixed; inset: 0; z-index: 0;
+  overflow: hidden; pointer-events: none;
+  opacity: var(--m, 0);
+}
+.meadow-bg canvas {
+  display: block; width: 100%; height: 100%;
+  object-fit: cover; object-position: 50% 50%;
+  image-rendering: crisp-edges; image-rendering: pixelated;
+  filter: brightness(var(--scene-bright));
+}
+@media (max-aspect-ratio: 1/1) { .meadow-bg canvas { object-position: 80% 50%; } }
+
+/* ---------- Header ---------- */
+.site-header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+  padding-top: calc(env(safe-area-inset-top, 0px) + 12px);
+  pointer-events: none;
+}
+.bar {
+  pointer-events: auto;
+  position: relative;
+  display: flex; align-items: center; gap: 12px;
+  height: 58px; padding: 0 10px;
+  border: 1px solid var(--line); border-radius: 999px;
+  box-shadow: var(--shadow);
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--font-mono); font-size: 13.5px; font-weight: 500; white-space: nowrap; padding-right: 6px; }
+.brand-photo { flex: none; width: 36px; height: 36px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); background: var(--surface-2); }
+.brand-name b { color: var(--accent); font-weight: 700; }
+.nav { margin-left: auto; display: flex; gap: 2px; }
+.nav a {
+  position: relative;
+  padding: 8px 12px; border-radius: 999px;
+  text-decoration: none; color: var(--muted);
+  font-size: 14.5px; font-weight: 500;
+  transition: color .15s, background .15s;
+}
+.nav a:hover { color: var(--fg); background: var(--surface-2); }
+.nav a.active { color: var(--fg); }
+.nav a.active::after {
+  content: ""; position: absolute; left: 50%; bottom: 3px; width: 4px; height: 4px; margin-left: -2px;
+  border-radius: 50%; background: var(--accent);
+}
+.tools { display: flex; align-items: center; gap: 8px; }
+.seg {
+  display: inline-flex; padding: 3px; gap: 2px;
+  border: 1px solid var(--line); border-radius: 999px;
+  font-family: var(--font-mono); font-size: 11.5px; font-weight: 600;
+}
+.seg button { padding: 4px 9px; border-radius: 999px; color: var(--muted); letter-spacing: .04em; }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.icon-btn {
+  width: 38px; height: 38px; border-radius: 50%;
+  display: inline-grid; place-items: center;
+  border: 1px solid var(--line); color: var(--fg);
+  transition: background .15s;
+}
+.icon-btn:hover { background: var(--surface-2); }
+.icon-btn svg { width: 17px; height: 17px; }
+.i-sun { display: var(--sun); }
+.i-moon { display: var(--moon); }
+.menu-btn { display: none; }
+.progress {
+  position: absolute; left: 26px; right: 26px; bottom: -1px; height: 2px; border-radius: 2px;
+  background: var(--accent); transform-origin: 0 50%; transform: scaleX(0);
+}
+
+@media (max-width: 900px) {
+  .menu-btn { display: inline-grid; }
+  .tools { margin-left: auto; }
+  .nav {
+    position: absolute; top: calc(100% + 8px); left: 0; right: 0;
+    flex-direction: column; gap: 0;
+    padding: 10px;
+    border: 1px solid var(--line); border-radius: 22px;
+    background: var(--card-glass);
+    -webkit-backdrop-filter: blur(16px) saturate(1.25);
+    backdrop-filter: blur(16px) saturate(1.25);
+    box-shadow: var(--shadow);
+    display: none;
+  }
+  .nav.open { display: flex; }
+  .nav a { padding: 12px 14px; font-size: 16px; border-radius: 14px; }
+  .nav a.active::after { left: auto; right: 16px; top: 50%; bottom: auto; margin-top: -2px; }
+}
+@media (max-width: 420px) {
+  .brand-name { display: none; }
+}
+
+/* ---------- Sections ---------- */
+.section { padding-block: clamp(72px, 10vw, 128px); }
+.meadow > .section { position: relative; z-index: 1; padding-block: clamp(120px, 26vh, 260px) 0; }
+.meadow > #stack { padding-top: 60vh; padding-top: 60svh; }   /* room for the landscape to fade in */
+.meadow-end { height: 72vh; height: 72svh; }
+
+/* Footer */
+.site-footer { padding-block: 8px 20px; }
+.foot {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px;
+  padding: 18px 24px; border: 1px solid var(--line); border-radius: 22px;
+  box-shadow: var(--shadow);
+  font-size: 13.5px; color: var(--muted);
+}
+.foot .mono { font-size: 12px; }
+.foot a { text-decoration: none; font-weight: 600; color: var(--fg); }
+.foot a:hover { text-decoration: underline; text-underline-offset: 3px; }

@@ -1,0 +1,9 @@
+/* =========================================================================
+   MOTION — respects the reader's "reduce motion" setting. Load this file last.
+   ========================================================================= */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .scene-img { transform: scale(3.03); filter: brightness(var(--scene-bright)); }
+  .name, .hero-card { transform: none; filter: none; }
+}
